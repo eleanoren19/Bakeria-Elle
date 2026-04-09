@@ -1,0 +1,99 @@
+/*general stuff*/
+a{
+    text-decoration: none;
+
+}
+body{
+    background-color: #fff8e6;
+}
+*{
+    font-family:"Montserrat", sans-serif;
+    color: #b07844;
+}
+
+/*now specific things*/
+.navbar{ /*navbar styling*/
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.midnav{ /*middle part of navbar styling*/
+    display: flex;
+}
+.navbartxt{ /*navbar text styling*/
+    margin-right: 20px;
+    color: #b07844;
+}
+
+/*now doing the recipe book styling*/
+
+.specialmuffin{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    filter: drop-shadow(4px 4px 4px rgb(213, 195, 168));
+    border-radius: 10px;
+    box-shadow: 0 4px 7px rgba(216, 187, 168, 0.5);
+    background-color: rgba(252, 205, 161, 0.2);
+    border: 1px solid rgb(255, 237, 221);
+    max-width: 700px;
+    margin: 40px auto;
+}
+.recipediv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 350px;
+    filter: drop-shadow(4px 4px 4px rgb(213, 195, 168));
+    background-color: rgba(252, 205, 161, 0.2);
+    border-radius: 10px;
+    box-shadow: 0 4px 7px rgba(216, 187, 168, 0.5);
+    border: 1px solid rgb(255, 237, 221);
+    padding: 15px;
+    margin-bottom: 20px;
+
+}
+.recipetxt{
+    font-weight: bold;
+}
+.recipes{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 5%;
+}
+.leftrecipes,
+.rightrecipes{
+    width: 350px;
+}
+
+/*css styling for the hidden extension in recipe cards*/
+.recipediv{
+    cursor: pointer;
+    flex-direction: column;
+}
+.preview{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.details{
+    display: none;
+    margin-top: 10px;
+    text-align: left;
+}
+.recipediv.open .details{
+    display: block;
+}
+.recipe{
+    margin-left: -160px;
+}
+.imgntxt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,56 @@
+/*general stuff*/
+a{
+    text-decoration: none;
+
+}
+body{
+    background-color: #fff8e6;
+}
+*{
+    font-family:"Montserrat", sans-serif;
+    color: #b07844;
+}
+
+/*navbar styling*/
+.navbar{ /*navbar styling*/
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.midnav{ /*middle part of navbar styling*/
+    display: flex;
+}
+.navbartxt{ /*navbar text styling*/
+    margin-right: 20px;
+    color: #b07844;
+}
+
+/*about the develoepr portion styling*/
+.top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.toptxt{
+    margin-left: 70px;
+}
+.topleft{
+    padding-right: 200px;
+}
+.bottommid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.midbutton{ /*styling the fake buttons*/
+    margin-right: 20px;
+    background-color: #ffebd8;
+    padding: 15px;
+    color: #b07844;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 1.5px solid white;
+    filter: drop-shadow(4px 4px 4px rgb(220, 195, 160))
+}

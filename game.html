@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;1,200&display=swap" rel="stylesheet">
+    <title>Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html"><img src="bakeria logo.png" width="100px" height="100px"></a>
+        <div class="midnav">
+            <a href="game.html"><h4 class="navbartxt">game</h4></a>
+            <a href="information.html"><h4 class="navbartxt">information</h4></a>
+            <a href="recipes.html"><h4 class="navbartxt">recipes</h4></a>
+        </div>
+    </div>
+    <center><img src="bakeria elle.png" style="width: 650px; height: auto;"></center>
+    <br><br>
+
+    <div class="game">
+        <div id="ingredients"></div>
+        <div id="bowl" class="bowl">
+            <img src="bowl.png" id="bowlImg">
+        </div>
+        <img id="mixer" src="mixer.png" style="display: none; width: 150px;">
+        <img id="dessert" style="display: none; width: 150px;">
+        <div id="message"></div>
+    </div>
+    <center><button onclick="window.location.href='recipes.html'">Back to recipes</button></center>
+    <br>
+    <center><h2>Try our other games!</h2></center>
+    <br>
+
+    <div class="carousel">
+        <div class="track">
+            <div class="group">
+                <div class="card"><a href="game.html?dessert=pancake"><img src="pancake.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=loaf"><img src="loaf.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=macaron"><img src="macaron.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=pie"><img src="pie.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=cinnamonroll"><img src="cinnamonroll.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=baobun"><img src="baobun.png" style="width: 80px; height: auto;"></a></div>
+            </div>
+            <div aria-hidden class="group">
+                <div class="card"><a href="game.html?dessert=pancake"><img src="pancake.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=loaf"><img src="loaf.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=macaron"><img src="macaron.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=pie"><img src="pie.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=cinnamonroll"><img src="cinnamonroll.png" style="width: 100px; height: auto;"></a></div>
+                <div class="card"><a href="game.html?dessert=baobun"><img src="baobun.png" style="width: 80px; height: auto;"></a></div>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

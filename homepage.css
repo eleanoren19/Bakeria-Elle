@@ -1,0 +1,102 @@
+/*general stuff*/
+a{
+    text-decoration: none;
+
+}
+body{
+    background-color: #fff8e6;
+}
+*{
+    font-family:"Montserrat", sans-serif;
+    color: #b07844;
+}
+
+/*now specific things*/
+.navbar{ /*navbar styling*/
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.midnav{ /*middle part of navbar styling*/
+    display: flex;
+}
+.navbartxt{ /*navbar text styling*/
+    margin-right: 20px;
+    color: #b07844;
+}
+
+/*middle part of webpage styling*/
+.specialtxt{
+    margin-left: 50px;
+}
+.mid , .bottommid{ /*making the image and text sit next to one another*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.innermid{ /*spacing the image and text*/
+    margin-right: 250px;
+}
+.midbutton{ /*styling the fake buttons*/
+    margin-right: 20px;
+    background-color: #ffebd8;
+    padding: 15px;
+    color: #b07844;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 1.5px solid white;
+    filter: drop-shadow(4px 4px 4px rgb(220, 195, 160))
+}
+
+/*bottom part of the webpage styling*/
+.otherrecipes{
+    background-color: #ffeabb;
+}
+
+
+.carousel{
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.track{
+    display: flex;
+    width: max-content;
+    animation: scroll 12s linear infinite;
+}
+.group{
+    display: flex;
+    gap: 1em;
+    flex-shrink: 0;
+}
+.card img{
+    width: 230px;
+    height: auto;
+    filter: drop-shadow(4px 4px 4px rgb(196, 195, 195));
+
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+@keyframes scroll{
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.recipebook{
+    background-color: #e8b483;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 25px;
+    border-color: white;
+    box-shadow: 5px 2px 10px rgb(196, 195, 195);
+}

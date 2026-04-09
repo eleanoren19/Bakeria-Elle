@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipebook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;1,200&display=swap" rel="stylesheet">
+    <!--importing font, and setting stylesheet-->
+    <link rel="stylesheet" href="recipes.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html"><img src="bakeria logo.png" width="100px" height="100px"></a>
+        <div class="midnav">
+            <a href="game.html"><h4 class="navbartxt">game</h4></a>
+            <a href="information.html"><h4 class="navbartxt">information</h4></a>
+            <a href="recipes.html"><h4 class="navbartxt">recipes</h4></a>
+        </div>
+    </div>
+    <center><img src="recipe book.png" style="width: 600px; height: auto;"></center>
+    
+    <div class="specialmuffin">
+        <div class="imgntxt">
+            <p class="recipetxt">Get into flavors with our delectable strawberry <br>
+                    muffin! Topped with strawberry bits and love,<br> 
+                    this muffin reaches a myriad of palettes!</p>
+            <a href="game.html?dessert=muffin"><img src="muffindessert.png" style="width: 140px; height: auto;"></a>
+        </div>
+        <div class="recipe">
+            <p><strong>Ingredients:</strong> flour, sugar, eggs, strawberries</p>
+            <p><strong>Steps:</strong><br>1.Mix batter with strawberries.<br>2.Pour into cups.<br>3.Bake.</p>
+        </div>
+    </div>
+
+    <center><h4>Click the recipe card for the recipe! <br>Click the pastry to go straight to the game!</h4></center>
+    <!--making the recipe containers-->
+    <div class="recipes">
+        <div class="leftrecipes">
+            
+            <div class="recipediv" data-recipe="macaron">
+                <div class="preview">
+                    <p class="recipetxt">A macaron is a small, colorful cookie with a soft filling inside.</p>
+                    <a href="game.html?dessert=macaron"><img src="macaron.png" style="width: 80px; height: auto;"></a>
+                </div>
+
+                <div class="details">
+                    <p><strong>Ingredients:</strong> almond flour, sugar, egg whites</p>
+                    <p><strong>Steps:</strong><br>1.Mix almond flour, sugar, and egg whites.<br>2.Pipe circles and let rest.<br>3.Bake and add filling.</p>
+                </div>
+            </div>
+
+            <div class="recipediv" data-recipe="baobun">
+                <div class="preview">
+                    <p class="recipetxt">A bao bun is a soft, fluffy steamed bun. It is filled with sweet flavors.</p>
+                    <a href="game.html?dessert=baobun"><img src="baobun.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, milk, sugar</p>
+                    <p><strong>Steps:</strong><br>1.Mix dough and let rise.<br>2.Shape into buns.<br>3.Steam until fluffy.</p>
+                </div>
+            </div>
+
+            <div class="recipediv" data-recipe="crossaint">
+                <div class="preview">
+                    <p class="recipetxt">A flaky, buttery crossaint. Best warm and fresh.</p>
+                    <a href="game.html?dessert=crossaint"><img src="crossaint.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, butter, sugar, milk</p>
+                    <p><strong>Steps:</strong><br>1.Roll dough with butter.<br>2.Fold and chill.<br>3.Bake until golden.</p>
+                </div>
+            </div>
+
+            <div class="recipediv" data-recipe="pancake">
+                <div class="preview">
+                <p class="recipetxt">A flat and fluffy pancake. Great with syrup or fruit.</p>
+                <a href="game.html?dessert=pancake"><img src="pancake.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, eggs, milk, sugar</p>
+                    <p><strong>Steps:</strong><br>1.Mix batter.<br>2.Pour on pan.<br>3.Flip and serve.</p>
+                </div>
+            </div>
+        </div>
+        <div class="rightrecipes">
+            <div class="recipediv" data-recipe="loaf">
+                <div class="preview">
+                    <p class="recipetxt">A loaf is baked in a long pan. It is easy to slice and share.</p>
+                    <a href="game.html?dessert=loaf"><img src="loaf.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, eggs, sugar, butter</p>
+                    <p><strong>Steps:</strong><br>1.Mix ingredients.<br>2.Pour into pan.<br>3.Bake.</p>
+                </div>
+            </div>
+
+            <div class="recipediv" data-recipe="cinnamonroll">
+                <div class="preview">
+                    <p class="recipetxt">A warm cinnamon roll filled with brown sugar.</p>
+                    <a href="game.html?dessert=cinnamonroll"><img src="cinnamonroll.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, sugar, butter, cinnamon</p>
+                    <p><strong>Steps:</strong><br>1.Roll dough with cinnamon sugar.<br>2.Cut into rolls.<br>3.Bake and glaze.</p>
+                </div>
+            </div>
+
+            <div class="recipediv" data-recipe="baguette">
+                <div class="preview">
+                    <p class="recipetxt">A baguette is long and crispy on the outside. It is soft on the inside.</p>
+                    <a href="game.html?dessert=baguette"><img src="baguette.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, milk</p>
+                    <p><strong>Steps:</strong><br>1.Mix dough and rise.<br>2.Shape long loaves.<br>3.Bake.</p>
+                </div>
+            </div>
+
+            <div class="recipediv" data-recipe="pie">
+                <div class="preview">
+                    <p class="recipetxt">A pie has a crust with filling inside. With cherry filling.</p>
+                    <a href="game.html?dessert=pie"><img src="pie.png" style="width: 80px; height: auto;"></a>
+                </div>
+                <div class="details">
+                    <p><strong>Ingredients:</strong> flour, sugar, butter, fruit filling</p>
+                    <p><strong>Steps:</strong><br>1.Make crust and filling.<br>2.Fill crust.<br>3.Bake.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="recipes.js"></script>
+</body>
+</html>
